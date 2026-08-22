@@ -11,12 +11,12 @@ Previously: Data Scientist at **ExploreAI** (South Africa)
 
 ## What I build
 
-- **Voice AI agents** — real-time conversational agents on VAPI and LiveKit: telephony, speech, LLM reasoning, and downstream workflow automation
-- **RAG systems** — retrieval-augmented pipelines over enterprise data with proper evaluation, guardrails, and human-in-the-loop review
-- **Multi-agent workflows** — orchestrated LLM agents (LangChain, AutoGen) that handle multi-step business processes end-to-end
-- **Recommender systems** — short-form video and product recommendation engines in production
-- **Computer vision** — face matching / identity verification, document intelligence, and CV analysis systems
-- **ML forecasting** — infrastructure and climate models, including national fibre-broadband uptake prediction and CO2 emission forecasting
+- **Voice AI agents** - real-time conversational agents on VAPI and LiveKit: telephony, speech, LLM reasoning, and downstream workflow automation
+- **RAG systems** - retrieval-augmented pipelines over enterprise data with proper evaluation, guardrails, and human-in-the-loop review
+- **Multi-agent workflows** - orchestrated LLM agents (LangChain, AutoGen) that handle multi-step business processes end-to-end
+- **Recommender systems** - short-form video and product recommendation engines in production
+- **Computer vision** - face matching / identity verification, document intelligence, and CV analysis systems
+- **ML forecasting** - infrastructure and climate models, including national fibre-broadband uptake prediction and CO2 emission forecasting
 
 ## Selected work
 
@@ -27,8 +27,8 @@ Previously: Data Scientist at **ExploreAI** (South Africa)
 |---|---|---|
 | **Production RAG Pipeline** *[repo link](https://liorn09.github.io/portfolio/)* | FastAPI + LangChain RAG service with retrieval evaluation, reranking, and guardrails | Python · LangChain · FastAPI · pgvector |
 | **Voice Agent Starter** *[repo link](https://liorn09.github.io/portfolio/)* | Real-time voice AI agent: telephony in, LLM reasoning, actions out | VAPI/LiveKit · Python · FastAPI |
-| **Reels Recommender — Case Study** *[repo link](https://liorn09.github.io/portfolio/)* | Candidate generation + ranking architecture for short-form video feeds | PyTorch · embeddings · vector search |
-| **CV Analysis Engine — Case Study** *[(repo link)](https://liorn09.github.io/portfolio/))\* | Parses, scores, and matches candidate CVs against role requirements | Python · LLMs · OCR |
+| **Reels Recommender - Case Study** *[repo link](https://liorn09.github.io/portfolio/)* | Candidate generation + ranking architecture for short-form video feeds | PyTorch · embeddings · vector search |
+| **CV Analysis Engine - Case Study** *[(repo link)](https://liorn09.github.io/portfolio/))\* | Parses, scores, and matches candidate CVs against role requirements | Python · LLMs · OCR |
 
 More projects and write-ups on my portfolio → **[liorn09.github.io/portfolio](https://liorn09.github.io/portfolio/)**
 
